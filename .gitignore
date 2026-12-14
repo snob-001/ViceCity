@@ -7,3 +7,7 @@ dist
 tools/work/
 .venv/
 __pycache__/
+
+# Original delivery archives and duplicate reference photos stay local.
+/*.zip
+/reference-images/

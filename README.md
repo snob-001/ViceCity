@@ -5,7 +5,7 @@ A scrollable city guide built in React, Vite, GSAP and Three.js. **3D city** sta
 ## Run locally
 
 1. Install [Node.js](https://nodejs.org/) 24 LTS or Node 22.12 or later in the 22.x line.
-2. Extract the ZIP into its own folder. Open a terminal there, beside `package.json`. On Windows you can use Command Prompt.
+2. Clone this repository or extract the ZIP into its own folder. Open a terminal there, beside `package.json`. On Windows you can use Command Prompt.
 3. Install the locked dependencies and start Vite.
 
 ```sh
@@ -85,7 +85,9 @@ npm run build
 npm run preview
 ```
 
-Serve the resulting `dist/` folder through a static HTTP or HTTPS host. Relative URLs support a repository subpath. For your own Git repository, copy the extracted source and assets including the lockfile, `.gitignore` and `.env.example`. Keep your existing Git history. Do not commit `.env.local`, `dist/` or `node_modules/`.
+Serve the resulting `dist/` folder through a static HTTP or HTTPS host. Relative URLs support a repository subpath. For your own Git repository, copy the extracted source and assets including the lockfile, `.gitignore` and `.env.example`. Keep your existing Git history. Do not commit `.env.local`, `dist/`, `node_modules/`, the original ZIP archives or duplicate `reference-images/`. The four supplied photos already live in `public/photos/`.
+
+Display WebP images are compressed at quality 82 where that saves at least 5%, keeping their original dimensions and filenames. The original KICC JPEGs, map geometry, depth maps, textures and videos are preserved. All tour modes remain available without downloading additional assets.
 
 ## Project map
 
